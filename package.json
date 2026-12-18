@@ -1,6 +1,6 @@
 {
   "name": "@janiscommerce/poc-publish-new",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Throwaway package to validate the creation of a package by Janis DevOps. Do not use.",
   "main": "index.js",
   "files": [
